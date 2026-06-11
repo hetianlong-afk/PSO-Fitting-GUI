@@ -1,0 +1,5 @@
+English-code cleanup report
+===========================
+All MATLAB .m files in this package were converted to English comments and English user/internal strings where Chinese text was detected.
+No Chinese characters remain in the packaged .m or .txt files according to a Unicode CJK scan.
+The computational workflow and GUI framework were kept unchanged; changes were limited to comments, messages, and compatibility strings.
